@@ -1,209 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Trishula Kalamkari celebrates handmade Pen Kalamkari on Bangalore Silk. Explore dupattas, sarees and fabric by the metre.">
+<meta name="theme-color" content="#4a1018">
 <title>Trishula Kalamkari | The Art of Indian Heritage</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Handmade Pen Kalamkari dupattas, sarees and fabric on Bangalore silk. Order through WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--maroon:#5a0f1a;--deep:#3b0a12;--gold:#b8922f;--goldlt:#e3c77a;--cream:#f8f0dd;--ivory:#fffaf0;--ink:#2a1a1a;
---serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',Arial,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{font-family:var(--sans);color:var(--ink);background:var(--ivory);line-height:1.65;font-size:16px}
-img{max-width:100%;display:block}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-/* header */
-header{position:sticky;top:0;z-index:20;background:var(--maroon);border-bottom:2px solid var(--gold)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--goldlt)}
-.logo{width:48px;height:48px;border-radius:50%;background:url(assets/trishula-logo.png) 62% 46%/cover;border:2px solid var(--gold);flex:none}
-.brand b{font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:.06em;line-height:1.1}
-nav ul{list-style:none;display:flex;gap:26px}
-nav a{text-decoration:none;color:var(--cream);font-size:15px;letter-spacing:.04em}
-nav a:hover{color:var(--goldlt)}
-#tog{display:none;background:none;border:1px solid var(--gold);color:var(--goldlt);padding:8px 12px;font:inherit;border-radius:4px}
-/* hero */
-.hero{background:var(--deep)}
-.hero a{display:block}
-.hero img{width:100%;height:auto}
-/* sections */
-section{padding:64px 0}
-h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,5vw,42px);color:var(--maroon);line-height:1.15;margin-bottom:14px}
-.lead{max-width:640px;font-size:17px}
-.center{text-align:center}.center .lead{margin:0 auto}
-.rule{width:90px;height:2px;background:var(--gold);margin:0 auto 22px}
-.cream{background:var(--cream)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.two p+p{margin-top:14px}
-.pen{background:var(--maroon);color:var(--cream)}
-.pen h2{color:var(--goldlt)}
-.pen ul{list-style:none;margin-top:18px}
-.pen li{padding:10px 0;border-top:1px solid rgba(227,199,122,.35)}
-.pen li:last-child{border-bottom:1px solid rgba(227,199,122,.35)}
-/* products */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
-.card{background:#fff;border:1px solid #e6d8b4;display:flex;flex-direction:column;text-align:left}
-.ph{height:300px;background-color:var(--cream);background-image:url(assets/trishula-hero.png);background-repeat:no-repeat;background-size:auto 150%}
-.ph.saree{background-position:2% 80%}
-.ph.dup{background-position:100% 80%}
-.ph.fab{background:var(--cream);overflow:hidden}
-.ph.fab img{width:100%;height:100%;object-fit:cover}
-.fabmsg{height:100%;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;color:var(--maroon);font-family:var(--serif);font-size:20px}
-.body{padding:20px;display:flex;flex-direction:column;flex:1}
-.body h3{font-family:var(--serif);font-size:26px;color:var(--maroon);font-weight:600;line-height:1.2}
-.meta{font-size:14px;color:#6b5a4a;margin:6px 0 12px}
-.price{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--ink);margin-bottom:16px}
-.price.q{font-size:19px;font-style:italic;font-weight:500;color:#6b5a4a}
-.btn{display:inline-block;margin-top:auto;text-align:center;text-decoration:none;background:var(--maroon);color:var(--goldlt);padding:13px 20px;border:1px solid var(--gold);font-size:15px;letter-spacing:.03em;border-radius:3px}
-.btn:hover{background:var(--deep)}
-.btn.wa{background:#1f7a46;color:#fff;border-color:#1f7a46}
-.btn.wa:hover{background:#17613a}
-.feat img{width:100%;border:6px solid var(--cream);outline:1px solid var(--gold)}
-.feat .ph2{background:var(--cream);border:1px dashed var(--gold);padding:60px 20px;text-align:center;color:var(--maroon);font-family:var(--serif);font-size:20px}
-/* footer */
-footer{background:var(--deep);color:var(--cream);padding:44px 0 90px;text-align:center}
-footer .logo{width:84px;height:84px;margin:0 auto 14px}
-footer .t{font-family:var(--serif);font-size:24px;color:var(--goldlt);letter-spacing:.08em}
-footer p{margin-top:6px;font-size:15px}
-footer .c{margin-top:22px;font-size:13px;opacity:.7}
-.fab-wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#1f7a46;color:#fff;text-decoration:none;padding:14px 20px;border-radius:40px;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.3)}
-@media(max-width:800px){
- #tog{display:block}
- nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--deep);padding:8px 20px 16px;border-bottom:2px solid var(--gold)}
- nav.open{display:block}
- nav ul{flex-direction:column;gap:0}
- nav a{display:block;padding:14px 0;border-bottom:1px solid rgba(227,199,122,.25)}
- .two,.grid{grid-template-columns:1fr}
- section{padding:48px 0}
- .brand b{font-size:17px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--wine:#4a1018;--wine2:#6d2028;--gold:#c8a66a;--cream:#f8f1e5;--ink:#2d211d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+a{color:inherit}.topline{height:5px;background:var(--gold)}
+header{position:sticky;top:0;z-index:10;background:#fffaf2ed;backdrop-filter:blur(10px);border-bottom:1px solid #e8d9c4}
+.nav{max-width:1200px;margin:auto;padding:10px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font:600 28px "Cormorant Garamond",serif;letter-spacing:2px;color:var(--wine);text-decoration:none}
+.brand img{width:43px;height:58px;object-fit:contain}
+nav{display:flex;gap:25px;flex-wrap:wrap}nav a{text-decoration:none;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
+.hero{background:var(--wine);overflow:hidden}.hero img{display:block;width:100%;height:auto;max-height:720px;object-fit:cover}
+.section{padding:75px 7%;max-width:1250px;margin:auto}.eyebrow{font-size:11px;letter-spacing:3px;color:var(--wine2);text-transform:uppercase}
+h1,h2,h3{font-family:"Cormorant Garamond",serif}h2{font-size:clamp(36px,5vw,54px);font-weight:500;color:var(--wine);margin:12px 0}
+.center{text-align:center}.lead{max-width:720px;margin:0 auto;color:#705d51;line-height:1.9;font-size:14px}
+.heritage{background:#efe4d3}.heritage-inner{max-width:1000px;margin:auto;padding:65px 7%;text-align:center}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.product{background:#fffaf2;border:1px solid #e7d8c3;padding:12px;display:flex;flex-direction:column}
+.product img{width:100%;height:235px;object-fit:cover}
+.product h3{font-size:27px;color:var(--wine);margin:15px 5px 5px}
+.product p{font-size:13px;color:#78675c;line-height:1.7;margin:4px 5px}
+.price{font-weight:600;color:var(--wine);margin:8px 5px}
+.btn{display:inline-block;background:var(--wine2);color:#fff;text-decoration:none;border:0;padding:13px 18px;font:500 11px "DM Sans";letter-spacing:1.3px;text-align:center;cursor:pointer;margin:10px 5px 5px}
+.btn:hover{background:var(--wine)}.outline{background:transparent;color:var(--wine);border:1px solid var(--wine)}
+.gallery-note{font-size:12px;color:#806e61;margin-top:18px}
+.craft{background:var(--wine);color:#f8eddd;text-align:center;padding:65px 7%}
+.craft h2{color:#e8ce9b}.craft p{max-width:720px;margin:auto;line-height:1.9;color:#ead9c8;font-size:14px}
+footer{background:#251416;color:#e9d9c7;padding:38px 7%;text-align:center}
+.footer-brand{display:flex;align-items:center;justify-content:center;gap:10px;font:600 25px "Cormorant Garamond",serif;letter-spacing:2px;color:#e8ce9b}
+.footer-brand img{width:34px;height:48px;object-fit:contain}
+footer p{font-size:12px;line-height:1.8;color:#cbb8a8}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}.brand{font-size:24px}.brand img{width:36px;height:49px}nav{gap:14px}nav a{font-size:10px}.section{padding:55px 6%}.products{grid-template-columns:1fr}.product img{height:270px}.hero img{min-height:200px;object-fit:cover}}
 </style>
 </head>
 <body>
-<header>
- <div class="wrap bar">
-  <a class="brand" href="#home"><span class="logo" role="img" aria-label="Trishula logo"></span><b>TRISHULA<br>KALAMKARI</b></a>
-  <button id="tog" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav"><ul>
-   <li><a href="#home">Home</a></li>
-   <li><a href="#story">Our Story</a></li>
-   <li><a href="#collections">Collections</a></li>
-   <li><a href="#contact">Contact</a></li>
-  </ul></nav>
- </div>
-</header>
-
-<main>
-<div class="hero" id="home"><a href="#collections"><img src="assets/trishula-hero.png" alt="Trishula Kalamkari. The Art of Indian Heritage. Two models wearing Kalamkari saree and dupatta."></a></div>
-
-<section class="center">
- <div class="wrap">
-  <h2>Hand-painted stories on silk</h2>
-  <div class="rule"></div>
-  <p class="lead">Trishula Kalamkari brings you dupattas, sarees and fabric painted by hand in the traditional Pen Kalamkari style. Each piece carries the art of Indian heritage, made to be worn and treasured.</p>
- </div>
+<div class="topline"></div>
+<header><div class="nav">
+<a class="brand" href="#home"><img src="assets/trishula-logo.png" alt="Trishula Kalamkari trident logo"><span>TRISHULA KALAMKARI</span></a>
+<nav><a href="#home">Home</a><a href="#heritage">Our Story</a><a href="#collections">Collections</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="home">
+<section class="hero" aria-label="Trishula Kalamkari brand banner"><img src="assets/trishula-hero.png" alt="Trishula Kalamkari — The Art of Indian Heritage"></section>
+<section class="section center" id="heritage">
+<div class="eyebrow">The art of Indian heritage</div><h2>Tradition, drawn by hand.</h2>
+<p class="lead">Trishula Kalamkari celebrates the beauty of handmade Pen Kalamkari and the stories carried through every motif. Rooted in Indian artistic heritage, our collection brings traditional artwork to Bangalore Silk.</p>
 </section>
-
-<section class="cream" id="story">
- <div class="wrap two">
-  <div>
-   <h2>Our Heritage</h2>
-   <p>Kalamkari means “work of the pen”. For centuries, artisans in Andhra Pradesh have told stories from Indian mythology and nature on cloth, one line at a time.</p>
-   <p>Trishula Kalamkari carries this tradition forward. We work with skilled hands so that every dupatta, saree and length of fabric keeps the character of the craft.</p>
-  </div>
-  <div class="feat" id="art">
-   <img src="assets/kalamkari-peacock-fabric.png" alt="Handmade Kalamkari fabric with peacocks, birds and lotus flowers on a green ground with a purple border" onerror="this.outerHTML='<div class=&quot;ph2&quot;>Add assets/kalamkari-peacock-fabric.png to show your featured Kalamkari artwork here.</div>'">
-  </div>
- </div>
+<section class="heritage"><div class="heritage-inner">
+<div class="eyebrow">Our craft</div><h2>Handmade Pen Kalamkari</h2>
+<p class="lead">From expressive birds and blooming lotuses to detailed traditional scenes, each artwork reflects the character of hand-drawn Kalamkari. Discover the design on a dupatta, a saree or fabric by the metre.</p>
+</div></section>
+<section class="section" id="collections">
+<div class="center"><div class="eyebrow">Explore the collection</div><h2>A design. Three ways to wear or create.</h2>
+<p class="lead">Our featured artwork is shown below. Product availability, fabric details and final pricing can be confirmed with us on WhatsApp.</p></div>
+<div class="products">
+<article class="product"><img src="assets/kalamkari-peacock-fabric.png" alt="Handmade Pen Kalamkari artwork with peacocks, lotus flowers and traditional motifs"><h3>Kalamkari Dupatta</h3><p>Handmade Pen Kalamkari artwork on Bangalore Silk.</p><div class="price">₹2,000</div><button class="btn" onclick="order('Kalamkari Dupatta','₹2,000')">ENQUIRE / ORDER ON WHATSAPP</button></article>
+<article class="product"><img src="assets/kalamkari-peacock-fabric.png" alt="Kalamkari peacock and lotus artwork for saree"><h3>Kalamkari Saree</h3><p>Handmade Pen Kalamkari on Bangalore Silk. Price depends on fabric and design.</p><div class="price">Contact for price</div><button class="btn" onclick="order('Kalamkari Saree','Price to be confirmed based on fabric and design')">ASK PRICE ON WHATSAPP</button></article>
+<article class="product"><img src="assets/kalamkari-peacock-fabric.png" alt="Kalamkari peacock and floral artwork fabric"><h3>Kalamkari Fabric</h3><p>Available by the metre. Price depends on fabric, design and required metres.</p><div class="price">Contact for price</div><button class="btn" onclick="order('Kalamkari Fabric by the metre','Please share fabric, design and metre requirements')">ASK PRICE ON WHATSAPP</button></article>
+</div>
+<p class="gallery-note center">The same uploaded artwork is used to illustrate all three product formats. Please confirm the exact product format and fabric availability before ordering.</p>
 </section>
-
-<section class="pen">
- <div class="wrap two">
-  <div>
-   <h2>Handmade Pen Kalamkari</h2>
-   <p>Every motif is drawn and filled in by hand with a bamboo pen, not printed by machine. That is why no two pieces are exactly alike.</p>
-  </div>
-  <ul>
-   <li>Drawn and painted by hand</li>
-   <li>Bangalore silk base</li>
-   <li>Peacocks, lotus flowers and mythological scenes</li>
-  </ul>
- </div>
-</section>
-
-<section id="collections" class="center">
- <div class="wrap">
-  <h2>Our Collections</h2>
-  <div class="rule"></div>
-  <p class="lead">Handmade Pen Kalamkari on Bangalore silk. Tap a button to ask us or order on WhatsApp.</p>
-  <div class="grid">
-   <article class="card">
-    <div class="ph dup" role="img" aria-label="Kalamkari dupatta"></div>
-    <div class="body">
-     <h3>Kalamkari Dupatta</h3>
-     <p class="meta">Handmade Pen Kalamkari · Bangalore Silk</p>
-     <p class="price">₹2,000</p>
-     <a class="btn wa" href="https://wa.me/919177549465?text=Hello%20Trishula%20Kalamkari%2C%20I%20would%20like%20to%20order%20a%20Kalamkari%20Dupatta%20(%E2%82%B92%2C000)." target="_blank" rel="noopener">Order on WhatsApp</a>
-    </div>
-   </article>
-   <article class="card">
-    <div class="ph saree" role="img" aria-label="Kalamkari saree"></div>
-    <div class="body">
-     <h3>Kalamkari Saree</h3>
-     <p class="meta">Handmade Pen Kalamkari · Bangalore Silk</p>
-     <p class="price q">Contact for Price</p>
-     <a class="btn" href="https://wa.me/919177549465?text=Hello%20Trishula%20Kalamkari%2C%20please%20share%20the%20price%20and%20designs%20for%20Kalamkari%20Sarees." target="_blank" rel="noopener">Ask about this saree</a>
-    </div>
-   </article>
-   <article class="card">
-    <div class="ph fab">
-     <img src="assets/kalamkari-peacock-fabric.png" alt="Kalamkari fabric" onerror="this.outerHTML='<div class=&quot;fabmsg&quot;>Kalamkari fabric photo coming soon</div>'">
-    </div>
-    <div class="body">
-     <h3>Kalamkari Fabric</h3>
-     <p class="meta">Sold by the metre</p>
-     <p class="price q">Contact for Price</p>
-     <a class="btn" href="https://wa.me/919177549465?text=Hello%20Trishula%20Kalamkari%2C%20please%20share%20the%20price%20for%20Kalamkari%20fabric%20by%20the%20metre." target="_blank" rel="noopener">Ask about fabric</a>
-    </div>
-   </article>
-  </div>
- </div>
-</section>
-
-<section class="cream center" id="contact">
- <div class="wrap">
-  <h2>Order or ask a question</h2>
-  <div class="rule"></div>
-  <p class="lead" style="margin-bottom:24px">Message us on WhatsApp with the piece you like. We will reply with price, availability and how to pay.</p>
-  <a class="btn wa" style="margin-top:0" href="https://wa.me/919177549465" target="_blank" rel="noopener">Chat on WhatsApp: +91 91775 49465</a>
- </div>
-</section>
+<section class="craft"><div class="eyebrow" style="color:#e8ce9b">TRISHULA KALAMKARI</div><h2>Art. Culture. Identity.</h2><p>Handmade Pen Kalamkari on Bangalore Silk — celebrating tradition, elegance and timeless beauty.</p><a class="btn outline" href="#collections">EXPLORE COLLECTION</a></section>
 </main>
-
-<footer>
- <div class="wrap">
-  <div class="logo" role="img" aria-label="Trishula logo"></div>
-  <div class="t">TRISHULA KALAMKARI</div>
-  <p>The Art of Indian Heritage</p>
-  <p>WhatsApp: +91 91775 49465</p>
-  <p class="c">© <span id="yr">2026</span> Trishula Kalamkari. All rights reserved.</p>
- </div>
+<footer id="contact">
+<div class="footer-brand"><img src="assets/trishula-logo.png" alt=""><span>TRISHULA KALAMKARI</span></div>
+<p>The Art of Indian Heritage</p><p>For product details, fabric options and orders, contact us on WhatsApp.</p>
+<a class="btn" href="https://wa.me/919177549465?text=Hello%20Trishula%20Kalamkari%2C%20I%20would%20like%20to%20enquire%20about%20your%20collection.">CHAT ON WHATSAPP</a>
+<p>© 2026 Trishula Kalamkari. All rights reserved.</p>
 </footer>
-
-<a class="fab-wa" href="https://wa.me/919177549465" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
-
 <script>
-var t=document.getElementById('tog'),n=document.getElementById('nav');
-t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});
-n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');t.setAttribute('aria-expanded',false)}});
-document.getElementById('yr').textContent=new Date().getFullYear();
+function order(product, price){
+ const msg = `Hello Trishula Kalamkari! I am interested in: ${product}. ${price}. Please share availability, fabric details and ordering information.`;
+ window.open('https://wa.me/919177549465?text='+encodeURIComponent(msg),'_blank');
+}
 </script>
-</body>
-</html>
+</body></html>
